@@ -1,0 +1,20 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>
+	{% if site.title != page.title %}
+		{{ page.title }} |
+	{% endif %}
+	{{ site.title }}
+</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+
+<link id="theme-css" rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+<script src="/assets/js/theme.js"></script>
+
+<meta name="application-name" content="{{ site.title }}">
+
+{% include favicon.html %}
+
+{% include seo.html %}

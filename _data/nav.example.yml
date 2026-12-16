@@ -1,0 +1,17 @@
+- title: Home
+  url: /
+- title: About
+  url: /about
+  key: a
+- title: Projects
+  items:
+    - title: Example project 1
+      url: https://github.com/github/explore
+    - title: Example project 2
+      url: https://example.com
+    - title: Example project 3
+      url: /example-project-3
+      key: e
+- title: Contact
+  url: /contact
+  key: c

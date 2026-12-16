@@ -1,0 +1,29 @@
+# Initial site settings.
+# Values with quotes are mandatory. Values without quotes are optional.
+title        : ""
+description  : ""
+## Only supports GitHub.
+repository   :
+color        : "#000000"
+markdown_ext : "markdown,mkdown,mkdn,mkd,md,html"
+author       : ""
+author_url   :
+
+defaults:
+  - values:
+      layout: "default"
+      title: ""
+
+plugins:
+  - "jekyll-github-metadata"
+
+sass:
+  sass_dir: _sass
+
+defaults:
+  - scope:
+      path: "pages"
+    values:
+      permalink: /:basename:output_ext
+      layout: "default"
+      title: ""
