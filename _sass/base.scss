@@ -184,6 +184,14 @@ div .btn-primary:hover {
 	color: colours.$light-placeholder;
 }
 
+// override card text colours
+.card-title, .card-header{
+	color: colours.$header-color;
+}
+.card-text {
+	color: colours.$main-color;
+}
+
 // No underline on navbar links
 .navbar a {
 	text-decoration: none;
@@ -383,11 +391,11 @@ html[dir=rtl] {
 }
 
 .card-image {
-	max-height: 128px;
+	max-height: 256px;
 }
 
 .card-image-header {
-	height: 145px;
+	height: 150px;
 	display: flex;
 	align-items: center;
 	justify-content: center;
