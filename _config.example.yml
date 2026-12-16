@@ -5,6 +5,7 @@ description  : ""
 ## Only supports GitHub.
 repository   :
 color        : "#000000"
+color_dark   : "#ffffff"
 markdown_ext : "markdown,mkdown,mkdn,mkd,md,html"
 author       : ""
 author_url   :
