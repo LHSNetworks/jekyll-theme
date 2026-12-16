@@ -14,7 +14,7 @@ layout: compress
 		<main>
 			<div class="container-fluid">
 				<div class="row pt-5 justify-content-center ">
-					<div class="col-sm-8">
+					<div class="col-sm-7">
 						{% assign content = content | replace: "<table>", '<div class="table-responsive"><table class="table">' | replace: "</table>", "</table></div>" %}
 						{% include anchor_headings.html html=content anchorBody="<small>#</small>" anchorClass="header-anchor" %}
 					</div>
