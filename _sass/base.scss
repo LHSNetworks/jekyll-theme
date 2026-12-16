@@ -682,6 +682,28 @@ a.footnote::after {
 	}
 }
 
+// Home hero
+.home-hero {
+	padding: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 48px) 24px 48px;
+  	position: relative;
+  	margin-bottom: 2em;
+  	padding: 3em 0;
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: center;
+	background-image: linear-gradient(rgba(0, 0, 0, 0.5) 50%, colours.$main-bg), var(--home-hero-background-image-url);
+}
+
+.home-hero h1 {
+	color: #FFFFFF;
+	font-weight: bold;
+}
+
+.home-hero p {
+	color: #FFFFFF;
+	font-weight: bold;
+}
+
 
 // FAQs
 #faq-container {
